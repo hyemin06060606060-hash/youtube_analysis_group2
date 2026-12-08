@@ -1,3 +1,7 @@
 streamlit
 kiwipiepy
 pandas
+streamlit
+kiwipiepy
+pandas
+matplotlib
